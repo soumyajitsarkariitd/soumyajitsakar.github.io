@@ -267,39 +267,7 @@
                 </div>
 
                 <p>
-                    Welcome to my academic homepage. I am a PhD student
-                    in Mathematics at the Indian Institute of Technology
-                    Delhi. My mathematical interests lie primarily in
-                    Algebraic Geometry.
-                </p>
-
-                <div class="buttons">
-                    <a href="#research" class="btn btn-primary">
-                        Research Interests
-                    </a>
-
-                    <a href="#contact" class="btn">
-                        Get in Touch
-                    </a>
-                </div>
-            </div>
-
-            <div class="profile-placeholder">
-                Add your professional photograph here
-            </div>
-
-        </div>
-    </div>
-
-
-    <!-- ABOUT -->
-    <section id="about">
-        <div class="container">
-
-            <h2>About Me</h2>
-
-            <p>
-                
+                    
 <!-- ABOUT ME -->
 <section id="about">
     <div class="container">
@@ -367,13 +335,23 @@
     </div>
 </section>
 
-            </p>
+            
+                </p>
 
-            <p style="margin-top: 15px;">
-                I am interested in exploring problems in pure
-                mathematics, particularly those arising in Number
-                Theory and Algebra.
-            </p>
+                <div class="buttons">
+                    <a href="#research" class="btn btn-primary">
+                        Research Interests
+                    </a>
+
+                    <a href="#contact" class="btn">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+
+            <div class="profile-placeholder">
+                Add your professional photograph here
+            </div>
 
         </div>
     </section>
@@ -390,12 +368,11 @@
             </p>
 
             <div class="interests">
-                <span class="tag">Number Theory</span>
-                <span class="tag">Modular Forms</span>
-                <span class="tag">Analytic Number Theory</span>
-                <span class="tag">Algebraic Number Theory</span>
+                <span class="tag">Algberiac Geometry</span>
                 <span class="tag">Abstract Algebra</span>
                 <span class="tag">Representation Theory</span>
+                <span class="tag">Modular Forms</span>
+                
             </div>
 
         </div>
@@ -474,7 +451,8 @@
             <p style="margin-top: 15px;">
                 Email:
                 <a href="mailto:YOUR_EMAIL@iitd.ac.in">
-                    YOUR_EMAIL@iitd.ac.in
+                    maz268493@iitd.ac.in
+                    soumyajitsarkar300@gmail.com
                 </a>
             </p>
 
