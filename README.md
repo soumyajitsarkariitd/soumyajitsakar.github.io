@@ -270,7 +270,7 @@
                     Welcome to my academic homepage. I am a PhD student
                     in Mathematics at the Indian Institute of Technology
                     Delhi. My mathematical interests lie primarily in
-                    Number Theory and Algebra.
+                    Algebraic Geometry.
                 </p>
 
                 <div class="buttons">
@@ -299,11 +299,74 @@
             <h2>About Me</h2>
 
             <p>
-                I am currently pursuing my PhD in Mathematics at
-                the Indian Institute of Technology Delhi (IIT Delhi).
-                I completed my Master's degree in Mathematics at
-                IIT Delhi and my Bachelor's degree at the
-                Institute of Mathematics and Applications, Bhubaneswar.
+                
+<!-- ABOUT ME -->
+<section id="about">
+    <div class="container">
+
+        <h2>About Me</h2>
+
+        <p>
+            Hi! My name is <strong>Soumyajit Sarkar</strong>, and I come
+            from Kalyani, a city in West Bengal, India.
+        </p>
+
+        <p style="margin-top: 15px;">
+            I completed my schooling at Kalyani University Experimental
+            High School. Subsequently, I pursued my Bachelor's degree
+            in Mathematics and Computing at the
+            <strong>Institute of Mathematics and Applications,
+            Bhubaneswar (2021–2024)</strong>. During my undergraduate
+            studies, I worked on a project on
+            <strong>Double Sequences</strong> under the supervision of
+            <strong>Professor Pinakidhar Baliarsingh</strong>.
+        </p>
+
+        <p style="margin-top: 15px;">
+            I went on to pursue my Master's degree in Mathematics at
+            the <strong>Indian Institute of Technology Delhi
+            (IIT Delhi)</strong>, graduating with the 2024–2026 batch.
+            My Master's thesis was conducted under the supervision
+            of <strong>Professor Ekata Saha</strong>, where I worked
+            on topics related to <strong>Modular Forms</strong>.
+        </p>
+
+        <p style="margin-top: 15px;">
+            Currently, I am a PhD student in Mathematics at
+            <strong>IIT Delhi</strong>, working under the supervision
+            of <strong>Professor Pinakinath Saha</strong>. My current
+            research interests lie in <strong>Algebraic Geometry</strong>,
+            and I look forward to exploring various problems and ideas
+            in this fascinating area of mathematics.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- BEYOND MATHEMATICS -->
+<section id="beyond">
+    <div class="container">
+
+        <h2>Beyond Mathematics</h2>
+
+        <p>
+            Beyond mathematics, I enjoy an active and creative lifestyle.
+            I play badminton, chess, and football, and I am passionate
+            about running and going to the gym.
+        </p>
+
+        <p style="margin-top: 15px;">
+            In my leisure time, I enjoy reading fiction, listening
+            to music, and watching films. I am particularly passionate
+            about <strong>Pink Floyd</strong> and their music.
+            I also love drawing and painting, which provide me with
+            a creative outlet beyond my mathematical pursuits.
+        </p>
+
+    </div>
+</section>
+
             </p>
 
             <p style="margin-top: 15px;">
